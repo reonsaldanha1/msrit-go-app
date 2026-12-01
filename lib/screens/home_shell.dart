@@ -49,7 +49,7 @@ class _HomeShellState extends State<HomeShell> {
                 const Text('MSRIT GO'),
                 const SizedBox(width: 8),
                 if (c.demoMode)
-                  _HeaderPill(
+                  const _HeaderPill(
                     label: 'DEMO',
                     color: AppTheme.statusWarning,
                   )

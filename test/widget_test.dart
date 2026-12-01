@@ -1,3 +1,4 @@
+import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:msrit_go/main.dart';
 import 'package:msrit_go/state/app_controller.dart';
@@ -7,6 +8,7 @@ void main() {
   testWidgets('MSRIT GO renders Attendance, CIE Marks, and Settings tabs',
       (WidgetTester tester) async {
     SharedPreferences.setMockInitialValues({'msrit_go_demo_mode_enabled': true});
+    FlutterSecureStorage.setMockInitialValues({});
 
     final controller = AppController();
     await controller.initialize(syncApiOnStart: false);
